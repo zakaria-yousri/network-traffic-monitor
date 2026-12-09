@@ -1,0 +1,14 @@
+[
+  {"timestamp":"2026-12-08T09:00:00Z","source":"10.20.0.12","destination":"10.20.0.1","protocol":"TCP","direction":"outbound","bytes":18400},
+  {"timestamp":"2026-12-08T09:01:00Z","source":"10.20.0.1","destination":"10.20.0.12","protocol":"TCP","direction":"inbound","bytes":32800},
+  {"timestamp":"2026-12-08T09:02:00Z","source":"10.20.0.18","destination":"10.20.0.53","protocol":"UDP","direction":"outbound","bytes":920},
+  {"timestamp":"2026-12-08T09:03:00Z","source":"10.20.0.53","destination":"10.20.0.18","protocol":"UDP","direction":"inbound","bytes":2140},
+  {"timestamp":"2026-12-08T09:04:00Z","source":"10.20.0.25","destination":"10.20.0.8","protocol":"TCP","direction":"outbound","bytes":88200},
+  {"timestamp":"2026-12-08T09:05:00Z","source":"10.20.0.8","destination":"10.20.0.25","protocol":"TCP","direction":"inbound","bytes":130400},
+  {"timestamp":"2026-12-08T09:06:00Z","source":"10.20.0.18","destination":"10.20.0.53","protocol":"UDP","direction":"outbound","bytes":880},
+  {"timestamp":"2026-12-08T09:07:00Z","source":"10.20.0.4","destination":"10.20.0.12","protocol":"ICMP","direction":"outbound","bytes":180},
+  {"timestamp":"2026-12-08T09:08:00Z","source":"10.20.0.12","destination":"10.20.0.4","protocol":"ICMP","direction":"inbound","bytes":180},
+  {"timestamp":"2026-12-08T09:09:00Z","source":"10.20.0.31","destination":"10.20.0.1","protocol":"TCP","direction":"outbound","bytes":26400},
+  {"timestamp":"2026-12-08T09:10:00Z","source":"10.20.0.1","destination":"10.20.0.31","protocol":"TCP","direction":"inbound","bytes":41900},
+  {"timestamp":"2026-12-08T09:11:00Z","source":"10.20.0.9","destination":"10.20.0.53","protocol":"UDP","direction":"outbound","bytes":760}
+]
