@@ -47,12 +47,32 @@ See STUDY_GUIDE.md. MIT License.
 
 Captured from the running app at 1920 × 1080.
 
+### Traffic overview
+
+A time-series summary makes changes in the imported sample easier to spot.
+
 ![Traffic overview](docs/screenshots/01-dashboard.png)
+
+### Inbound connections
+
+This captured filter isolates inbound flow records and their byte totals.
 
 ![Inbound connections](docs/screenshots/02-inbound-connections.png)
 
+### Recent records
+
+A shorter time window narrows the table to the latest records.
+
 ![Recent records](docs/screenshots/03-recent-traffic.png)
 
+### Flow details
+
+The selected record exposes its endpoints, protocol, direction, and bytes.
+
 ![Flow details](docs/screenshots/04-flow-details.png)
+
+### Import dialog
+
+The importer demonstrates adding a local flow dataset without packet capture.
 
 ![Import dialog](docs/screenshots/05-import-flows.png)
